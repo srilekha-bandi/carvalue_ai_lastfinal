@@ -1,0 +1,59 @@
+{
+  "dataset_rows": 11511,
+  "target": "Price_Lakhs",
+  "features": [
+    "Brand",
+    "Model",
+    "Location",
+    "Year",
+    "Kilometers_Driven",
+    "Fuel_Type",
+    "Transmission",
+    "Owner_Type",
+    "Mileage",
+    "Engine",
+    "Power",
+    "Seats"
+  ],
+  "model_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "mae": 4.8659934773873985,
+      "rmse": 12.125640022199006,
+      "r2": 0.9194
+    },
+    {
+      "model": "Random Forest",
+      "mae": 4.120496363611303,
+      "rmse": 12.127040775585135,
+      "r2": 0.9185
+    },
+    {
+      "model": "Extra Trees",
+      "mae": 4.167534761422301,
+      "rmse": 13.619911236142062,
+      "r2": 0.9193321321332811
+    },
+    {
+      "model": "Linear Regression",
+      "mae": 12.112502049433395,
+      "rmse": 20.813134638803618,
+      "r2": 0.8116233752315164
+    },
+    {
+      "model": "Ridge Regression",
+      "mae": 14.16151761907905,
+      "rmse": 28.579285502063126,
+      "r2": 0.6448148844747151
+    }
+  ],
+  "best": {
+    "best_model": "Gradient Boosting",
+    "metrics": {
+      "model": "Gradient Boosting",
+      "mae": 4.8659934773873985,
+      "rmse": 12.125640022199006,
+      "r2": 0.9194
+    }
+  }
+}
